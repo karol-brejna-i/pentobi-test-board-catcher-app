@@ -1,4 +1,4 @@
-app version: 0.3.0
-source commit: bd613aa
-build time: 2026-12-02 09:46:24 UTC
+app version: 0.3.1
+source commit: 9365926
+build time: 2026-12-03 12:50:40 UTC
 base path: /pentobi-test-board-catcher-app/
